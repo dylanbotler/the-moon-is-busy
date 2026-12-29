@@ -2,7 +2,7 @@
 
 The Moon's own diary for 2027, as a calendar you can add to yours: https://dylanbotler.com/the-moon-is-busy/
 
-> **20 Feb.** Jupiter (1 of 4 today)
+> **20 Feb.** Jupiter (1 of 4)
 
 Every appointment is a real event at its real time: phases, eclipses, near and far points, and meetings with planets and bright stars. The feelings are made up. The few all-day entries (April Fools' Day, the last Apollo visitors leaving) are ordinary dates, not calculated.
 

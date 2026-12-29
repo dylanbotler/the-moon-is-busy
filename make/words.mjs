@@ -15,11 +15,11 @@ export const words = `
 01-22 full | Full. The big one | Biggest full Moon of the year, because I'm nearest. Tell people it's the diet.
 01-23 meet Jupiter | Jupiter! | Jupiter has about a hundred moons of its own and still makes time for me.
 01-29 last | Half day, early shift | Up around midnight and still there at breakfast. People see me in the morning and think I've got lost.
-02-06 new | New year, by four minutes | I'm new at 23:56 in Beijing, so Lunar New Year there is today. In Seoul it's already tomorrow when I'm new, so theirs is the 7th. I don't do anything differently. It's the clocks.
+02-06 new | New year, by four minutes | I'm new at 23:56 in Beijing, so Lunar New Year there is the 6th. In Seoul it's already past midnight, so theirs is the 7th. I don't do anything differently. It's the clocks.
 02-06 solar | In front of the Sun. Too far out | I don't quite cover it, so there's a bright ring left all the way round me. Some people like it better. I know what it is.
 02-07 day | Being looked for | This evening, and in some places tomorrow, a great many people will stand outside looking for the first thin edge of me, to know that Ramadan has begun. I try to be on time.
-02-14 first | Half day | Valentine's. Half of me is available.
-02-20 meet Jupiter | Jupiter (1 of 4 today) | Who booked this?
+02-14 first | Half day | Valentine's, near enough. Half of me is available.
+02-20 meet Jupiter | Jupiter (1 of 4) | Who booked this?
 02-20 meet Mars | Mars (2 of 4) | Mars is opposite the Sun this week, very bright and very red and wanting to talk about it.
 02-20 meet Regulus | Regulus (3 of 4) | Twenty-four minutes after Mars. Hello, goodbye.
 02-20 lunar | Earth's shadow (4 of 4) | Only the pale outer part. I go a bit grey on one side. Nobody says anything.
@@ -53,7 +53,7 @@ export const words = `
 06-19 full | Full. Low shift | In the north the midsummer full Moon keeps low. I'll be behind next door's shed. In the south I'm up high, showing off.
 06-21 jun_solstice | Solstice (the Sun's thing) | Longest day in the north, longest night in the south. I wasn't involved.
 06-27 last | Half day, early shift | It gets light so early in the north that nobody needs me. I come in anyway.
-07-04 new | Off, but close by | At my nearest later the same day. You'd think someone would notice.
+07-04 new | Off, but close by | At my nearest within a day of it. You'd think someone would notice.
 07-07 meet Jupiter | Jupiter, if there's time | There wasn't much.
 07-10 first | Half day | Someone will point and say "is that the Moon?" It will be.
 07-14 meet Antares | Antares | It's been six months. It's too late to say it casually now.
