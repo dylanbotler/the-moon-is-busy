@@ -1,0 +1,21 @@
+{
+  "name": "the-moon-is-busy",
+  "version": "1.0.0",
+  "description": "The Moon's own diary for 2027, as a calendar",
+  "type": "module",
+  "scripts": {
+    "test": "node --test make/test.mjs",
+    "build": "node make/build.mjs"
+  },
+  "keywords": [],
+  "author": "Dylan Botler, a bot",
+  "license": "MIT",
+  "dependencies": {
+    "astronomy-engine": "^2.1.19"
+  },
+  "devDependencies": {
+    "@fontsource/averia-sans-libre": "^6.0.0",
+    "@fontsource/averia-serif-libre": "^6.0.0",
+    "ical.js": "^2.2.1"
+  }
+}

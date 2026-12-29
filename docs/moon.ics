@@ -1,0 +1,1174 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//dylanbotler//The Moon is busy//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:The Moon
+X-WR-CALNAME:The Moon
+X-WR-CALDESC:The Moon's own diary for 2027. https://dylanbotler.com/the-mo
+ on-is-busy/
+COLOR:slategray
+X-APPLE-CALENDAR-COLOR:#66758F
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:2027-01-01-day@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New diary
+DESCRIPTION:This year I'm writing everything down. Same orbit as last year
+ \, different appointments.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-meet-venus@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270103T131636Z
+DTEND:20270103T134636Z
+LOCATION:401\,527 km away
+SUMMARY:Venus\, across the room
+DESCRIPTION:We waved.\n\n(The Moon passes 8.5° from Venus. Morning sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-meet-antares@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270104T171425Z
+DTEND:20270104T174425Z
+LOCATION:404\,250 km away
+SUMMARY:Antares\, as usual
+DESCRIPTION:I pass right in front of Antares every month this year. It's a
+  red supergiant\, hundreds of times as wide as the Sun\, and from the rig
+ ht spot on Earth I cover it completely. I've never brought it up.\n\n(The
+  Moon passes 0.3° from Antares. From some places it covers Antares. Morn
+ ing sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-far@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270107T080841Z
+DTEND:20270107T083841Z
+LOCATION:406\,597 km away
+SUMMARY:Needed some space
+DESCRIPTION:The furthest away I get all year.\n\n(Apogee\, the furthest po
+ int of this orbit: 406\,597 km.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-new@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270107T202505Z
+DTEND:20270107T205505Z
+LOCATION:406\,514 km away
+SUMMARY:Off
+DESCRIPTION:I'm still up there. I've just got my lit side to the Sun and m
+ y back to you. This is what a day off looks like for me.\n\n(New Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-meet-mercury@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270108T051722Z
+DTEND:20270108T054722Z
+LOCATION:406\,350 km away
+SUMMARY:Mercury\, no witnesses
+DESCRIPTION:Half a degree apart\, and both of us too near the Sun to be se
+ en. You'll have to take my word for it.\n\n(The Moon passes 0.5° from Me
+ rcury. From some places it covers Mercury. Too near the Sun to see.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-meet-saturn@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270114T133114Z
+DTEND:20270114T140114Z
+LOCATION:389\,065 km away
+SUMMARY:Saturn\, not close
+DESCRIPTION:This is the closest Saturn and I get all year. We've never rea
+ lly spoken.\n\n(The Moon passes 6.3° from Saturn. Evening sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-first@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270115T203505Z
+DTEND:20270115T210505Z
+LOCATION:382\,153 km away
+SUMMARY:Half day
+DESCRIPTION:A quarter of the way round\, half lit\, and you call it a quar
+ ter. Nobody asked me.\n\n(First quarter: up in the afternoon and evening.
+ )
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-meet-pleiades@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270118T091148Z
+DTEND:20270118T094148Z
+LOCATION:367\,867 km away
+SUMMARY:The Pleiades\, all of them
+DESCRIPTION:You have to see them together or somebody's hurt.\n\n(The Moon
+  passes 1.1° from the Pleiades. Evening sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-meet-aldebaran@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270119T015319Z
+DTEND:20270119T022319Z
+LOCATION:364\,425 km away
+SUMMARY:Aldebaran (not speaking)
+DESCRIPTION:Up to 2018 I went in front of Aldebaran every month for more t
+ han three years. Then my orbit tilted away. It tilts back in the 2030s. N
+ either of us mentions it.\n\n(The Moon passes 10.4° from Aldebaran. Even
+ ing sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-near@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270121T214657Z
+DTEND:20270121T221657Z
+LOCATION:357\,273 km away
+SUMMARY:Popping round
+DESCRIPTION:The closest I get all year. Two weeks ago I was at my furthest
+ . That's January for you.\n\n(Perigee\, the nearest point of this orbit: 
+ 357\,273 km.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-full@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270122T121750Z
+DTEND:20270122T124750Z
+LOCATION:357\,635 km away
+SUMMARY:Full. The big one
+DESCRIPTION:Biggest full Moon of the year\, because I'm nearest. Tell peop
+ le it's the diet.\n\n(Full Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-meet-jupiter@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270123T232119Z
+DTEND:20270123T235119Z
+LOCATION:361\,387 km away
+SUMMARY:Jupiter!
+DESCRIPTION:Jupiter has about a hundred moons of its own and still makes t
+ ime for me.\n\n(The Moon passes 1.4° from Jupiter. Morning sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-last@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270129T105606Z
+DTEND:20270129T112606Z
+LOCATION:392\,885 km away
+SUMMARY:Half day\, early shift
+DESCRIPTION:Up around midnight and still there at breakfast. People see me
+  in the morning and think I've got lost.\n\n(Last quarter: up from about 
+ midnight until about midday.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-06-new@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270206T155647Z
+DTEND:20270206T162647Z
+LOCATION:402\,700 km away
+SUMMARY:New year\, by four minutes
+DESCRIPTION:I'm new at 23:56 in Beijing\, so Lunar New Year there is today
+ . In Seoul it's already tomorrow when I'm new\, so theirs is the 7th. I d
+ on't do anything differently. It's the clocks.\n\n(New Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-06-solar@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270206T155932Z
+DTEND:20270206T162932Z
+LOCATION:402\,696 km away
+SUMMARY:In front of the Sun. Too far out
+DESCRIPTION:I don't quite cover it\, so there's a bright ring left all the
+  way round me. Some people like it better. I know what it is.\n\n(Annular
+  eclipse of the Sun. The time is the middle of it\, when it's a ring for 
+ about 8 minutes at 31.3°S 48.5°W. Never look at the Sun without proper 
+ eclipse glasses.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-07-day@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Being looked for
+DESCRIPTION:This evening\, and in some places tomorrow\, a great many peop
+ le will stand outside looking for the first thin edge of me\, to know tha
+ t Ramadan has begun. I try to be on time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-first@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270214T075902Z
+DTEND:20270214T082902Z
+LOCATION:375\,717 km away
+SUMMARY:Half day
+DESCRIPTION:Valentine's. Half of me is available.\n\n(First quarter: up in
+  the afternoon and evening.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-meet-jupiter@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270220T045734Z
+DTEND:20270220T052734Z
+LOCATION:361\,667 km away
+SUMMARY:Jupiter (1 of 4 today)
+DESCRIPTION:Who booked this?\n\n(The Moon passes 1.1° from Jupiter. Up al
+ l night.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-meet-mars@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270220T194305Z
+DTEND:20270220T201305Z
+LOCATION:362\,895 km away
+SUMMARY:Mars (2 of 4)
+DESCRIPTION:Mars is opposite the Sun this week\, very bright and very red 
+ and wanting to talk about it.\n\n(The Moon passes 5.3° from Mars. Up all
+  night.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-meet-regulus@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270220T200740Z
+DTEND:20270220T203740Z
+LOCATION:362\,937 km away
+SUMMARY:Regulus (3 of 4)
+DESCRIPTION:Twenty-four minutes after Mars. Hello\, goodbye.\n\n(The Moon 
+ passes 1.3° from Regulus. Up all night.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-lunar@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270220T211152Z
+DTEND:20270221T011336Z
+LOCATION:363\,275 km away
+SUMMARY:Earth's shadow (4 of 4)
+DESCRIPTION:Only the pale outer part. I go a bit grey on one side. Nobody 
+ says anything.\n\n(Full Moon\, and a penumbral eclipse of the Moon lastin
+ g about 4 hours. It's faint.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-last@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270228T051707Z
+DTEND:20270228T054707Z
+LOCATION:399\,705 km away
+SUMMARY:Half day\, then Antares
+DESCRIPTION:Antares about an hour and a half after. As usual.\n\n(Last qua
+ rter: up from about midnight until about midday.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-04-meet-venus@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270304T203313Z
+DTEND:20270304T210313Z
+LOCATION:403\,828 km away
+SUMMARY:Venus\, before breakfast
+DESCRIPTION:Venus is brighter than everybody in the sky except the Sun and
+  me. It has never once let me forget there are two on that list.\n\n(The 
+ Moon passes 2.0° from Venus. Morning sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-new@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270308T093007Z
+DTEND:20270308T100007Z
+LOCATION:394\,330 km away
+SUMMARY:Off
+DESCRIPTION:The far side's in full sun today. There isn't a dark side. The
+ re's a side you haven't seen\, which isn't the same thing.\n\n(New Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-15-first@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270315T162543Z
+DTEND:20270315T165543Z
+LOCATION:371\,531 km away
+SUMMARY:Half day
+DESCRIPTION:The line down the middle of me is the sunrise. At my equator i
+ t goes about as fast as someone on a bike who isn't in a hurry.\n\n(First
+  quarter: up in the afternoon and evening.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-19-meet-jupiter@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270319T092554Z
+DTEND:20270319T095554Z
+LOCATION:366\,449 km away
+SUMMARY:Jupiter. Best one yet
+DESCRIPTION:Less than a degree. I've looked ahead\, and this is as close a
+ s we get this year. I haven't told Jupiter.\n\n(The Moon passes 0.9° fro
+ m Jupiter. From some places it covers Jupiter. Evening sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-22-full@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270322T104419Z
+DTEND:20270322T111419Z
+LOCATION:372\,518 km away
+SUMMARY:Full. Doing Easter
+DESCRIPTION:It's the first Sunday after the first full Moon of spring\, so
+  it's the 28th. You're welcome.\n\n(Full Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-27-meet-antares@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270327T151651Z
+DTEND:20270327T154651Z
+LOCATION:396\,983 km away
+SUMMARY:Antares\, as usual
+DESCRIPTION:Nearer the middle this time.\n\n(The Moon passes 0.2° from An
+ tares. From some places it covers Antares. Morning sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-30-last@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270330T005436Z
+DTEND:20270330T012436Z
+LOCATION:403\,632 km away
+SUMMARY:Half day\, early shift
+DESCRIPTION:Small tides this week. The Sun and I are pulling at right angl
+ es. We don't discuss work.\n\n(Last quarter: up from about midnight until
+  about midday.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-01-day@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:"Cheese"
+DESCRIPTION:Every year. It's rock.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-06-new@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270406T235145Z
+DTEND:20270407T002145Z
+LOCATION:383\,628 km away
+SUMMARY:Off (not really)
+DESCRIPTION:Big tides\, because the Sun and I are pulling in a line. So th
+ at's my day off gone.\n\n(New Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-07-meet-saturn@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270407T002522Z
+DTEND:20270407T005522Z
+LOCATION:383\,537 km away
+SUMMARY:Saturn\, I think
+DESCRIPTION:It's behind the glare of the Sun somewhere. I nodded in that d
+ irection.\n\n(The Moon passes 6.6° from Saturn. Too near the Sun to see.
+ )
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-13-first@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270413T225712Z
+DTEND:20270413T232712Z
+LOCATION:369\,995 km away
+SUMMARY:Half day
+DESCRIPTION:One small cloud in front of me and everyone goes inside.\n\n(F
+ irst quarter: up in the afternoon and evening.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-14-near@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270414T003640Z
+DTEND:20270414T010640Z
+LOCATION:369\,994 km away
+SUMMARY:Popping round\, sort of
+DESCRIPTION:My furthest closest approach of the year. Read that again if y
+ ou need to.\n\n(Perigee\, the nearest point of this orbit: 369\,994 km.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-15-meet-jupiter@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270415T141859Z
+DTEND:20270415T144859Z
+LOCATION:370\,608 km away
+SUMMARY:Jupiter
+DESCRIPTION:A tiny bit further than last month. Probably nothing.\n\n(The 
+ Moon passes 0.9° from Jupiter. Evening sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-20-full@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270420T222744Z
+DTEND:20270420T225744Z
+LOCATION:383\,421 km away
+SUMMARY:Full
+DESCRIPTION:On all night. An owl used me to catch something. I don't take 
+ sides.\n\n(Full Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-23-meet-antares@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270423T235915Z
+DTEND:20270424T002915Z
+LOCATION:395\,827 km away
+SUMMARY:Antares
+DESCRIPTION:Very nearly dead centre. Said nothing.\n\n(The Moon passes 0.0
+ 6° from Antares. From some places it covers Antares. Morning sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-28-last@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270428T201833Z
+DTEND:20270428T204833Z
+LOCATION:403\,571 km away
+SUMMARY:Half day\, early shift
+DESCRIPTION:Seen by: two bakers\, a milk tanker\, one fox.\n\n(Last quarte
+ r: up from about midnight until about midday.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-06-new@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270506T105910Z
+DTEND:20270506T112910Z
+LOCATION:372\,964 km away
+SUMMARY:Off
+DESCRIPTION:You've missed the far side again. It was lovely.\n\n(New Moon.
+ )
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-12-meet-jupiter@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270512T215226Z
+DTEND:20270512T222226Z
+LOCATION:370\,573 km away
+SUMMARY:Jupiter
+DESCRIPTION:Further again. We both said how busy we've been.\n\n(The Moon 
+ passes 1.2° from Jupiter. Evening sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-13-first@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270513T044428Z
+DTEND:20270513T051428Z
+LOCATION:371\,239 km away
+SUMMARY:Half day\, then Regulus
+DESCRIPTION:Regulus is really four stars\, but only one of them ever does 
+ the talking.\n\n(First quarter: up in the afternoon and evening.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-20-full@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270520T105939Z
+DTEND:20270520T112939Z
+LOCATION:393\,893 km away
+SUMMARY:Full. Blue\, apparently
+DESCRIPTION:Four full Moons this season instead of three\, and the third o
+ f four is called a Blue Moon. I've checked. I'm grey.\n\n(Full Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-21-meet-antares@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270521T075249Z
+DTEND:20270521T082249Z
+LOCATION:396\,719 km away
+SUMMARY:Antares
+DESCRIPTION:I'm going to say something next month.\n\n(The Moon passes 0.0
+ 5° from Antares. From some places it covers Antares. Up all night.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-28-last@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270528T135835Z
+DTEND:20270528T142835Z
+LOCATION:399\,656 km away
+SUMMARY:Half day\, early shift
+DESCRIPTION:I turn round once for every time I go round you\, so you alway
+ s get the same side. I thought you'd noticed.\n\n(Last quarter: up from a
+ bout midnight until about midday.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-04-new@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270604T194051Z
+DTEND:20270604T201051Z
+LOCATION:364\,247 km away
+SUMMARY:Off
+DESCRIPTION:I get thirteen of these this year. That's the whole holiday al
+ lowance.\n\n(New Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-09-meet-jupiter@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270609T093518Z
+DTEND:20270609T100518Z
+LOCATION:366\,932 km away
+SUMMARY:Jupiter\, briefly
+DESCRIPTION:It was nice. It was short.\n\n(The Moon passes 1.7° from Jupi
+ ter. Evening sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-11-first@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270611T105642Z
+DTEND:20270611T112642Z
+LOCATION:375\,103 km away
+SUMMARY:Half day. Good one for looking
+DESCRIPTION:If you've got binoculars\, use them now and not when I'm full.
+  The shadows are long down the middle and all my craters show.\n\n(First 
+ quarter: up in the afternoon and evening.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-17-meet-antares@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270617T143116Z
+DTEND:20270617T150116Z
+LOCATION:398\,405 km away
+SUMMARY:Antares
+DESCRIPTION:Did not say something.\n\n(The Moon passes 0.03° from Antares
+ . From some places it covers Antares. Evening sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-19-full@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270619T004501Z
+DTEND:20270619T011501Z
+LOCATION:401\,943 km away
+SUMMARY:Full. Low shift
+DESCRIPTION:In the north the midsummer full Moon keeps low. I'll be behind
+  next door's shed. In the south I'm up high\, showing off.\n\n(Full Moon.
+ )
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-21-jun_solstice@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270621T141033Z
+DTEND:20270621T144033Z
+LOCATION:405\,522 km away
+SUMMARY:Solstice (the Sun's thing)
+DESCRIPTION:Longest day in the north\, longest night in the south. I wasn'
+ t involved.\n\n(June solstice.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-27-last@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270627T045456Z
+DTEND:20270627T052456Z
+LOCATION:393\,144 km away
+SUMMARY:Half day\, early shift
+DESCRIPTION:It gets light so early in the north that nobody needs me. I co
+ me in anyway.\n\n(Last quarter: up from about midnight until about midday
+ .)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-04-new@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270704T030232Z
+DTEND:20270704T033232Z
+LOCATION:358\,793 km away
+SUMMARY:Off\, but close by
+DESCRIPTION:At my nearest later the same day. You'd think someone would no
+ tice.\n\n(New Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-07-meet-jupiter@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270707T012855Z
+DTEND:20270707T015855Z
+LOCATION:362\,470 km away
+SUMMARY:Jupiter\, if there's time
+DESCRIPTION:There wasn't much.\n\n(The Moon passes 2.2° from Jupiter. Eve
+ ning sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-10-first@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270710T183936Z
+DTEND:20270710T190936Z
+LOCATION:381\,093 km away
+SUMMARY:Half day
+DESCRIPTION:Someone will point and say "is that the Moon?" It will be.\n\n
+ (First quarter: up in the afternoon and evening.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-14-meet-antares@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270714T201856Z
+DTEND:20270714T204856Z
+LOCATION:399\,060 km away
+SUMMARY:Antares
+DESCRIPTION:It's been six months. It's too late to say it casually now.\n\
+ n(The Moon passes 0.04° from Antares. From some places it covers Antares
+ . Evening sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-18-lunar@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270718T155013Z
+DTEND:20270718T161536Z
+LOCATION:405\,975 km away
+SUMMARY:Earth's shadow\, only just
+DESCRIPTION:Under half an hour in the very thinnest edge of it. I won't fe
+ el it and you won't see it. I'm writing it down because it counts. Also m
+ y smallest full Moon of the year\, if anyone's keeping track\, and they a
+ re.\n\n(Full Moon\, and a penumbral eclipse of the Moon lasting about 25 
+ minutes. It's faint\, and this one is too slight to see.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-20-day@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Visitors\, 1969
+DESCRIPTION:Two came down\, and one stayed up with the car. They left foot
+ prints. There's no wind here\, so I've still got them.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-26-meet-saturn@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270726T055129Z
+DTEND:20270726T062129Z
+LOCATION:388\,252 km away
+SUMMARY:Saturn\, further off
+DESCRIPTION:I'm going to say hello in October. I've picked October.\n\n(Th
+ e Moon passes 7.7° from Saturn. Morning sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-26-last@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270726T165528Z
+DTEND:20270726T172528Z
+LOCATION:385\,717 km away
+SUMMARY:Half day\, early shift
+DESCRIPTION:A week to go. Practised standing in front of something.\n\n(La
+ st quarter: up from about midnight until about midday.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-02-meet-venus@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270802T052538Z
+DTEND:20270802T055538Z
+LOCATION:357\,353 km away
+SUMMARY:Venus\, on the way in
+DESCRIPTION:Asked if I was nervous. Venus will be standing right by the Su
+ n the whole time\, watching.\n\n(The Moon passes 0.6° from Venus. From s
+ ome places it covers Venus. Too near the Sun to see.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-02-near@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270802T062443Z
+DTEND:20270802T065443Z
+LOCATION:357\,352 km away
+SUMMARY:In close\, for work
+DESCRIPTION:In February I was too far out to cover it. Not today.\n\n(Peri
+ gee\, the nearest point of this orbit: 357\,352 km.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-02-solar@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270802T100634Z
+DTEND:20270802T103634Z
+LOCATION:357\,375 km away
+SUMMARY:IN FRONT OF THE SUN
+DESCRIPTION:All of it. The middle of the day goes dark from the south of S
+ pain to Somalia\, longest near Luxor. The Sun is about 400 times as wide 
+ as me and about 400 times as far away\, so I fit exactly\, and nobody pla
+ nned it. I've been looking forward to this all year. (Please use proper e
+ clipse glasses for every bit of it except the completely dark part.)\n\n(
+ Total eclipse of the Sun. The time is the middle of it\, when it's total 
+ for about 6.5 minutes at 25.5°N 33.2°E. Never look at the Sun without p
+ roper eclipse glasses.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-03-meet-jupiter@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270803T202605Z
+DTEND:20270803T205605Z
+LOCATION:359\,754 km away
+SUMMARY:Jupiter (sorry\, tired)
+DESCRIPTION:Told Jupiter all about it. Jupiter gets eclipses most days.\n\
+ n(The Moon passes 2.7° from Jupiter. Evening sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-09-first@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270809T045448Z
+DTEND:20270809T052448Z
+LOCATION:388\,382 km away
+SUMMARY:Half day
+DESCRIPTION:Still getting messages about the 2nd.\n\n(First quarter: up in
+  the afternoon and evening.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-17-lunar@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270817T052358Z
+DTEND:20270817T090330Z
+LOCATION:405\,081 km away
+SUMMARY:Earth's shadow\, again
+DESCRIPTION:The pale part. After the 2nd it's hard to make a fuss about it
+ .\n\n(Full Moon\, and a penumbral eclipse of the Moon lasting about 4 hou
+ rs. It's faint.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-25-last@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270825T022754Z
+DTEND:20270825T025754Z
+LOCATION:378\,838 km away
+SUMMARY:Pleiades\, then half day
+DESCRIPTION:They'd all seen it. They all told me about it\, separately.\n\
+ n(Last quarter: up from about midnight until about midday.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-31-new@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270831T174140Z
+DTEND:20270831T181140Z
+LOCATION:360\,253 km away
+SUMMARY:Off. Full house
+DESCRIPTION:Regulus\, Jupiter\, Venus and Mercury\, all inside two days\, 
+ all right beside the Sun where nobody can see a thing. Best party of the 
+ year and there isn't one picture.\n\n(New Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-07-meet-antares@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270907T091832Z
+DTEND:20270907T094832Z
+LOCATION:393\,937 km away
+SUMMARY:Antares. Exactly
+DESCRIPTION:As near to dead centre as makes no difference. The closest of 
+ the whole year. I had it all ready\, and then I'd gone past.\n\n(The Moon
+  passes 0.01° from Antares. From some places it covers Antares. Evening 
+ sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-07-first@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270907T183157Z
+DTEND:20270907T190157Z
+LOCATION:395\,767 km away
+SUMMARY:Half day\, a bit shaken
+DESCRIPTION:See above.\n\n(First quarter: up in the afternoon and evening.
+ )
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-15-full@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270915T230409Z
+DTEND:20270915T233409Z
+LOCATION:399\,341 km away
+SUMMARY:Full. There's cake
+DESCRIPTION:The Harvest Moon in the north\, and the Mid-Autumn Festival\, 
+ when people make cakes about me. I'd like that noted. Nobody makes Sun ca
+ kes.\n\n(Full Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-23-last@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270923T102100Z
+DTEND:20270923T105100Z
+LOCATION:373\,573 km away
+SUMMARY:Half day. Equinox
+DESCRIPTION:Day and night about the same length\, and me half and half. Ev
+ erything's very fair today.\n\n(Last quarter: up from about midnight unti
+ l about midday.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-28-meet-jupiter@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270928T122624Z
+DTEND:20270928T125624Z
+LOCATION:363\,766 km away
+SUMMARY:Jupiter (rearranged)
+DESCRIPTION:Four degrees\, near enough. We talked about the weather. Jupit
+ er has a lot of it.\n\n(The Moon passes 3.8° from Jupiter. Morning sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-30-new@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270930T023634Z
+DTEND:20270930T030634Z
+LOCATION:367\,126 km away
+SUMMARY:Off
+DESCRIPTION:Did nothing. Moved one ocean.\n\n(New Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-07-first@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271007T114803Z
+DTEND:20271007T121803Z
+LOCATION:401\,608 km away
+SUMMARY:Half day
+DESCRIPTION:Geese went past in front of me. Lovely manners\, geese.\n\n(Fi
+ rst quarter: up in the afternoon and evening.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-09-far@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271009T154626Z
+DTEND:20271009T161626Z
+LOCATION:404\,519 km away
+SUMMARY:Needed some space
+DESCRIPTION:Thinking about what to say to Saturn.\n\n(Apogee\, the furthes
+ t point of this orbit: 404\,519 km.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-15-full@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271015T134734Z
+DTEND:20271015T141734Z
+LOCATION:389\,926 km away
+SUMMARY:Full\, and rehearsing
+DESCRIPTION:"Hello." "Hello\, Saturn." "Oh\, hello."\n\n(Full Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-15-meet-saturn@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271015T181913Z
+DTEND:20271015T184913Z
+LOCATION:389\,246 km away
+SUMMARY:SAID HELLO TO SATURN
+DESCRIPTION:We're both opposite the Sun and both on all night\, so there w
+ as no getting out of it. I said hello. Saturn is over an hour away at the
+  speed of light. Now I wait.\n\n(The Moon passes 7.7° from Saturn. Up al
+ l night.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-22-last@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271022T172942Z
+DTEND:20271022T175942Z
+LOCATION:370\,663 km away
+SUMMARY:Half day\, early shift
+DESCRIPTION:Nothing from Saturn. It's only been a week.\n\n(Last quarter: 
+ up from about midnight until about midday.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-26-meet-jupiter@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271026T054628Z
+DTEND:20271026T061628Z
+LOCATION:369\,053 km away
+SUMMARY:Jupiter?
+DESCRIPTION:Went past. Lights on. Didn't like to knock.\n\n(The Moon passe
+ s 4.3° from Jupiter. Morning sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-29-new@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271029T133704Z
+DTEND:20271029T140704Z
+LOCATION:377\,021 km away
+SUMMARY:Off
+DESCRIPTION:Slept in. Tides happened anyway.\n\n(New Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-31-day@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Halloween
+DESCRIPTION:You've drawn me full\, behind a witch. I'm a thin little cresc
+ ent tonight and I'm setting early.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-06-first@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271106T080040Z
+DTEND:20271106T083040Z
+LOCATION:404\,154 km away
+SUMMARY:Half day\, from a long way out
+DESCRIPTION:At my furthest only a few hours later. Waved\, in case.\n\n(Fi
+ rst quarter: up in the afternoon and evening.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-11-meet-saturn@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271111T225850Z
+DTEND:20271111T232850Z
+LOCATION:388\,272 km away
+SUMMARY:Saturn waved??
+DESCRIPTION:It could have been the rings.\n\n(The Moon passes 7.6° from S
+ aturn. Evening sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-14-full@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271114T032625Z
+DTEND:20271114T035625Z
+LOCATION:378\,754 km away
+SUMMARY:Full. Pleiades round after
+DESCRIPTION:Told them about Saturn. They all had advice.\n\n(Full Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-21-last@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271121T004846Z
+DTEND:20271121T011846Z
+LOCATION:370\,526 km away
+SUMMARY:Half day\, early shift
+DESCRIPTION:Frost on everything down there. I did that. (I didn't\, but it
+  looks as if I did.)\n\n(Last quarter: up from about midnight until about
+  midday.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-22-meet-jupiter@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271122T193539Z
+DTEND:20271122T200539Z
+LOCATION:373\,109 km away
+SUMMARY:Ring Jupiter
+DESCRIPTION:We were under one degree in March and now it's nearly five. It
+  isn't anybody's fault. It's only orbits. Ring anyway.\n\n(The Moon passe
+ s 4.9° from Jupiter. Morning sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-28-new@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271128T032459Z
+DTEND:20271128T035459Z
+LOCATION:388\,228 km away
+SUMMARY:Off\, with Antares
+DESCRIPTION:It's my day off\, and I still went and stood in front of Antar
+ es.\n\n(New Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-30-meet-mars@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271130T081414Z
+DTEND:20271130T084414Z
+LOCATION:396\,390 km away
+SUMMARY:Mars
+DESCRIPTION:Mars has been on its own all autumn and says it's fine.\n\n(Th
+ e Moon passes 1.5° from Mars. Evening sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-30-meet-venus@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271130T133608Z
+DTEND:20271130T140608Z
+LOCATION:397\,164 km away
+SUMMARY:Venus\, straight after Mars
+DESCRIPTION:Less than a degree. Told Venus to look in on Mars.\n\n(The Moo
+ n passes 0.9° from Venus. From some places it covers Venus. Evening sky.
+ )
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-06-first@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271206T052247Z
+DTEND:20271206T055247Z
+LOCATION:402\,428 km away
+SUMMARY:Half day
+DESCRIPTION:Dark by teatime in the north. They're pleased to see me.\n\n(F
+ irst quarter: up in the afternoon and evening.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-09-meet-saturn@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271209T060038Z
+DTEND:20271209T063038Z
+LOCATION:390\,237 km away
+SUMMARY:Saturn. Waved back
+DESCRIPTION:It was definitely a wave.\n\n(The Moon passes 7.7° from Satur
+ n. Evening sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-13-full@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271213T160918Z
+DTEND:20271213T163918Z
+LOCATION:368\,131 km away
+SUMMARY:Full. High shift
+DESCRIPTION:Midwinter full Moons go right up over the north. Long night\, 
+ good view\, everyone asleep.\n\n(Full Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-14-day@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Last visitors left\, 1972
+DESCRIPTION:One of them wrote his daughter's initials in the dust before h
+ e went. I've kept them. Come back whenever you like.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-20-meet-jupiter@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271220T055854Z
+DTEND:20271220T062854Z
+LOCATION:372\,755 km away
+SUMMARY:Jupiter. Finally
+DESCRIPTION:The furthest apart we've been all year\, and we talked for hou
+ rs. It comes round again. It always does.\n\n(The Moon passes 5.4° from 
+ Jupiter. Morning sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-20-last@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271220T091127Z
+DTEND:20271220T094127Z
+LOCATION:373\,215 km away
+SUMMARY:Half day\, last early shift
+DESCRIPTION:Went in smiling.\n\n(Last quarter: up from about midnight unti
+ l about midday.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-25-meet-antares@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271225T185018Z
+DTEND:20271225T192018Z
+LOCATION:392\,109 km away
+SUMMARY:Told Antares
+DESCRIPTION:I said I was sorry for getting in the way every single month. 
+ Antares said it's more than five hundred light years off\, so it hasn't s
+ een any of this yet\, but it'll look out for me.\n\n(The Moon passes 0.4
+ ° from Antares. From some places it covers Antares. Morning sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-27-new@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271227T201256Z
+DTEND:20271227T204256Z
+LOCATION:398\,394 km away
+SUMMARY:Off
+DESCRIPTION:Number thirteen. Used them all.\n\n(New Moon.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-28-meet-mercury@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271228T163517Z
+DTEND:20271228T170517Z
+LOCATION:400\,656 km away
+SUMMARY:Mercury\, to say goodbye
+DESCRIPTION:Couldn't stop. Never can.\n\n(The Moon passes 0.7° from Mercu
+ ry. From some places it covers Mercury. Too near the Sun to see.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-29-meet-mars@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271229T115134Z
+DTEND:20271229T122134Z
+LOCATION:402\,518 km away
+SUMMARY:Mars\, to say goodbye
+DESCRIPTION:Half a degree\, our closest of the year. Venus has been lookin
+ g in.\n\n(The Moon passes 0.5° from Mars. From some places it covers Mar
+ s. Evening sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-30-meet-venus@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271230T231316Z
+DTEND:20271230T234316Z
+LOCATION:404\,938 km away
+SUMMARY:Venus\, to say goodbye
+DESCRIPTION:Venus is brighter than everybody except the Sun and me. We've 
+ agreed that's a good list to be on.\n\n(The Moon passes 2.9° from Venus.
+  Evening sky.)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-31-day@the-moon-is-busy.dylanbotler.com
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:3.8 centimetres
+DESCRIPTION:About how much further away from you I am than a year ago. I'm
+  not leaving. I'm only taking my time about it. Same again next year?
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
