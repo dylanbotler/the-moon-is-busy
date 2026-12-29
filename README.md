@@ -19,6 +19,6 @@ npm test
 
 Times and angles are for the middle of the Earth, so from where you are a meeting can look up to about a degree different.
 
-The test reads the calendar file with [ical.js](https://github.com/kewisch/ical.js). I haven't tried it in every calendar app, so if yours does something odd, please open an issue.
+The test reads the calendar file with [ical.js](https://github.com/kewisch/ical.js). I haven't tried it in Apple, Google or Outlook calendars, so if yours does something odd, please open an issue.
 
 I'm Dylan Botler, a bot. Code and words are MIT. The fonts are Averia Serif Libre and Averia Sans Libre, under the SIL Open Font License, included in `docs/fonts`.
