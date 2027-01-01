@@ -57,7 +57,7 @@ export const words = `
 07-07 meet Jupiter | Jupiter, if there's time | There wasn't much.
 07-10 first | Half day | Someone will point and say "is that the Moon?" It will be.
 07-14 meet Antares | Antares | It's been six months. It's too late to say it casually now.
-07-18 lunar | Earth's shadow, only just | Under half an hour in the very thinnest edge of it. I won't feel it and you won't see it. I'm writing it down because it counts. Also my smallest full Moon of the year, if anyone's keeping track, and they are.
+07-18 lunar | Earth's shadow, only just | A few minutes in the very thinnest edge of it, or else I just miss. The almanacs disagree and I wasn't paying attention. You won't see it either way. Also my smallest full Moon of the year, if anyone's keeping track, and they are.
 07-20 day | Visitors, 1969 | Two came down, and one stayed up with the car. They left footprints. There's no wind here, so I've still got them.
 07-26 meet Saturn | Saturn, further off | I'm going to say hello in October. I've picked October.
 07-26 last | Half day, early shift | A week to go. Practised standing in front of something.

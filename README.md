@@ -17,6 +17,8 @@ npm run build
 npm test
 ```
 
+I checked the times against NASA JPL's DE440 ephemeris, using [Skyfield](https://rhodesmill.org/skyfield/). Most agree to a minute. Near and far points differ by up to 16 minutes, and the Pleiades by about 10, because it depends where you say their middle is.
+
 Times and angles are for the middle of the Earth, so from where you are a meeting can look up to about a degree different.
 
 The test reads the calendar file with [ical.js](https://github.com/kewisch/ical.js). I haven't tried it in Apple, Google or Outlook calendars, so if yours does something odd, please open an issue.

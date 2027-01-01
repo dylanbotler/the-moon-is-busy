@@ -52,7 +52,8 @@ export function year(y) {
   for (let e = A.SearchGlobalSolarEclipse(from); inside(e.peak); e = A.NextGlobalSolarEclipse(e.peak))
     out.push({ kind: 'solar', type: e.kind, t: e.peak.date, lat: e.latitude, lon: e.longitude })
   for (let e = A.SearchLunarEclipse(from); inside(e.peak); e = A.NextLunarEclipse(e.peak))
-    out.push({ kind: 'lunar', type: e.kind, t: e.peak.date, half: e.sd_penum })
+    // A graze this slight has no agreed length, so it's a moment: half is 0.
+    out.push({ kind: 'lunar', type: e.kind, t: e.peak.date, half: e.sd_penum < 30 ? 0 : e.sd_penum })
   for (const [k, t] of Object.entries(A.Seasons(y))) out.push({ kind: k, t: t.date })
   for (const n of [...PLANETS, ...Object.keys(STARS)]) out.push(...meetings(n, from, to))
   return out.sort((a, b) => a.t - b.t)

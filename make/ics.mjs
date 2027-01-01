@@ -17,7 +17,7 @@ const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//dylanbotler//The Moo
   'COLOR:slategray', 'X-APPLE-CALENDAR-COLOR:#66758F', 'REFRESH-INTERVAL;VALUE=DURATION:P7D', 'X-PUBLISHED-TTL:P7D']
 for (const e of entries) {
   const id = e.key.toLowerCase().replace(/\W+/g, '-')
-  lines.push('BEGIN:VEVENT', `UID:${YEAR}-${id}@the-moon-is-busy.dylanbotler.com`, 'DTSTAMP:20261230T000000Z')
+  lines.push('BEGIN:VEVENT', `UID:${YEAR}-${id}@the-moon-is-busy.dylanbotler.com`, 'DTSTAMP:20270101T000000Z')
   if (e.day) {
     const next = new Date(+e.t + 864e5)
     lines.push(`DTSTART;VALUE=DATE:${stamp(e.t).slice(0, 8)}`, `DTEND;VALUE=DATE:${stamp(next).slice(0, 8)}`)

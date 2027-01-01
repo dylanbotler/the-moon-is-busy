@@ -22,7 +22,9 @@ function fact(e) {
       e.long = about(local.total_end.time.ut - local.total_begin.time.ut)
       return `${e.type == 'total' ? 'Total' : 'Annular'} eclipse of the Sun. The time is the middle of it, when it's ${e.type == 'total' ? 'total' : 'a ring'} for ${e.long} at ${Math.abs(e.lat).toFixed(1)}°${e.lat < 0 ? 'S' : 'N'} ${Math.abs(e.lon).toFixed(1)}°${e.lon < 0 ? 'W' : 'E'}. Never look at the Sun without proper eclipse glasses.`
     }
-    case 'lunar': return `Full Moon, and a penumbral eclipse of the Moon lasting about ${e.half > 60 ? Math.round(e.half / 30) + " hours" : Math.round(e.half * 2) + " minutes"}. It's faint${e.half < 30 ? ', and this one is too slight to see' : ''}.`
+    case 'lunar': return e.half
+      ? `Full Moon, and a penumbral eclipse of the Moon lasting about ${Math.round(e.half / 30)} hours. It's faint.`
+      : "Full Moon, at the very edge of the Earth's outer shadow. NASA lists it as an eclipse and some almanacs don't. Too slight to see."
     case 'meet': {
       const who = e.who == 'Pleiades' ? 'the Pleiades' : e.who
       const cover = e.deg < 0.9 ? (e.who == 'Pleiades' ? ' From some places it covers some of them.' : ` From some places it covers ${who}.`) : ''
